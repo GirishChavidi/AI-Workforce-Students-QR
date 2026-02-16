@@ -1,0 +1,251 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  padding: 20px;
+
+  animation: pageFade 0.5s ease forwards;
+  opacity: 0;
+}
+
+@keyframes pageFade {
+  to {
+    opacity: 1;
+  }
+}
+
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  animation: modernEntrance 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  opacity: 0;
+}
+@keyframes modernEntrance {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) scale(0.96);
+    filter: blur(8px);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.01);
+    filter: blur(0px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.card:hover {
+  transform: translateY(-4px);
+  transition: transform 0.3s ease;
+}
+
+
+.logoWrapper img {
+  height: 40px;
+  margin-bottom: 20px;
+}
+
+.photo {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 10px 0;
+  display: block;
+}
+
+.verified {
+  background: #dcfce7;
+  color: #166534;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 14px;
+
+  display: flex;         
+  align-items: center;
+  justify-content: center; 
+  gap: 6px;
+
+  margin: 10px 0;
+}
+
+.tick {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+
+.name {
+  margin: 10px 0 4px;
+}
+
+.id {
+  color: #0aacec;
+  margin-bottom: 15px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  animation-duration: 0.6s;
+  animation-fill-mode: forwards;
+}
+
+/* Left Stat */
+.stats div:nth-child(1) {
+  animation-name: slideFromLeft;
+}
+
+/* Middle Stat */
+.stats div:nth-child(2) {
+  animation-name: slideFromBottom;
+  animation-delay: 0.2s;
+}
+
+/* Right Stat */
+.stats div:nth-child(3) {
+  animation-name: slideFromRight;
+  animation-delay: 0.4s;
+}
+@keyframes slideFromLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.skill {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* example colors */
+.skill0  { background: #e0e7ff; color: #3730a3; }
+.skill1  { background: #dcfce7; color: #166534; }
+.skill2  { background: #fef9c3; color: #854d0e; }
+.skill3  { background: #fee2e2; color: #991b1b; }
+.skill4  { background: #f3e8ff; color: #6b21a8; }
+
+.skill5  { background: #cffafe; color: #155e75; }
+.skill6  { background: #fde68a; color: #92400e; }
+.skill7  { background: #ddd6fe; color: #5b21b6; }
+.skill8  { background: #bae6fd; color: #075985; }
+.skill9  { background: #bbf7d0; color: #14532d; }
+
+.skill10 { background: #fecaca; color: #7f1d1d; }
+.skill11 { background: #e9d5ff; color: #581c87; }
+.skill12 { background: #fed7aa; color: #7c2d12; }
+.skill13 { background: #fbcfe8; color: #831843; }
+.skill14 { background: #d1fae5; color: #065f46; }
+
+.skill15 { background: #fef3c7; color: #78350f; }
+.skill16 { background: #c7d2fe; color: #1e3a8a; }
+.skill17 { background: #e0f2fe; color: #0c4a6e; }
+.skill18 { background: #fae8ff; color: #701a75; }
+.skill19 { background: #d9f99d; color: #365314; }
+
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.primary {
+  background: #2563eb;
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.secondary {
+  background: #e5e7eb;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.loaderWrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.rotatingLogo img {
+  height: 60px;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
