@@ -1,16 +1,232 @@
-# React + Vite
+🚀 AI.WORKFORCE Student QR Verification System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A production-ready QR-based student verification platform built using React + Vite + Context API.
 
-Currently, two official plugins are available:
+This system allows organizations to:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Generate unique QR codes for students
 
-## React Compiler
+Scan QR codes to verify student authenticity
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Display secure student profile details
 
-## Expanding the ESLint configuration
+View completed projects
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+View and download certificates
+
+Prevent data tampering
+
+Provide a professional HR-friendly interface
+
+🌐 Live Flow
+🔹 1. QR Scan
+
+Each student has a unique QR code.
+
+Scan QR → Opens Preview Page
+
+🔹 2. Preview Page
+
+Displays:
+
+Student Photo
+
+Name & ID
+
+Attendance
+
+Grade
+
+Number of Projects
+
+Skill Set (Color-coded tags)
+
+Verified Badge
+
+With 2 actions:
+
+✅ OK (close preview)
+
+🔎 View Full Profile
+
+🔹 3. Full Verification Page
+
+Displays:
+
+Verified badge (AI.WORKFORCE Experience Centre)
+
+Student Details
+
+Project Overview
+
+View Project Details
+
+View Certificates (modal preview + download)
+
+🔹 4. Project Detail Page
+
+Each project shows:
+
+Overview
+
+Key Features
+
+Responsibilities
+
+Skills Demonstrated
+
+System Architecture
+
+With skeleton loading animation.
+
+🧠 Tech Stack
+Frontend
+
+React (Functional Components)
+
+React Router v6
+
+Context API (Global State)
+
+CSS Modules (Component-based styling)
+
+Vite
+
+QR & Utilities
+
+qrcode.react
+
+html-to-image
+
+file-saver
+
+Backend
+
+Node / API Server (Cloudflare Tunnel)
+
+Token-based verification
+
+📁 Project Structure
+aiwork-student-ui/
+│
+├── public/
+│   ├── logo.png
+│   ├── ai.jpeg
+│
+├── src/
+│   ├── api/
+│   │   └── studentApi.js
+│   │
+│   ├── context/
+│   │   └── StudentContext.jsx
+│   │
+│   ├── pages/
+│   │   ├── Preview.jsx
+│   │   ├── Verify.jsx
+│   │   ├── ProjectDetail.jsx
+│   │   └── AdminBulkQR.jsx
+│   │
+│   ├── components/
+│   │   ├── projects/
+│   │   ├── certificates/
+│   │   └── ui/
+│   │
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   │
+│   ├── config.js
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── .env
+├── vite.config.js
+└── package.json
+
+🔐 Security Features
+
+Token-based student verification
+
+No direct student data exposure
+
+QR mapped to secure backend
+
+Proxy handling during development
+
+Certificate preview via secure endpoint
+
+📱 Responsive Design
+
+Fully responsive and tested on:
+
+✅ Android
+
+✅ iPhone (iOS Safari)
+
+✅ Tablet
+
+✅ Laptop
+
+✅ Desktop
+
+Uses modern CSS module structure with:
+
+Smooth animations
+
+Skeleton loaders
+
+Modern UI cards
+
+Professional layout
+
+⚙️ Installation
+
+cd aiwork-student-ui
+npm install
+npm run dev
+
+
+🏗 Deployment
+
+Recommended:
+
+Cloudflare Pages (Frontend)
+
+Cloudflare Tunnel 
+
+Build command:
+
+npm run build
+
+
+Output folder:
+
+dist/
+
+🎯 Real-World Use Case
+
+Designed for:
+
+Training Institutes
+
+Universities
+
+HR Verification Systems
+
+EdTech Platforms
+
+Resume Authentication
+
+📌 Key Highlights
+
+✔ Clean architecture
+✔ Component-based styling
+✔ Context API state management
+✔ QR generation & download
+✔ Certificate preview modal
+✔ Professional animations
+✔ Production-ready structure
+
+👨‍💻 Developed By
+
+Girish Chavidi
+Frontend Developer | React | UI Systems
