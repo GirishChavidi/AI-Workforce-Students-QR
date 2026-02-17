@@ -7,7 +7,6 @@ export default defineConfig({
   server: {
     host: true,
     port: 5173,
-
     proxy: {
       "/api": {
         target: "https://api.aiworkforce.in",
@@ -16,10 +15,5 @@ export default defineConfig({
         rewrite: (path) => path.replace(/^\/api/, "")
       }
     }
-  },
-
-  build: {
-    outDir: "dist",
-    sourcemap: false
   }
 });
